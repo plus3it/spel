@@ -14,7 +14,7 @@ on:
 
 jobs:
   release:
-    uses: plus3it/actions-workflows/.github/workflows/release.yml@a6e41877e630b2e3f15b265c2567cfb1076b1346
+    uses: plus3it/actions-workflows/.github/workflows/release.yml@8843b0ea620fa522f6accfdf37bb9dc488a77ed5
     secrets:
       release-token: ${{ secrets.GH_RELEASES_TOKEN }}
     with:
