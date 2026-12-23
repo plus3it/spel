@@ -1,5 +1,21 @@
 ## Changelog
 
+### [2026.12.1](https://github.com/plus3it/spel/releases/tag/2026.12.1)
+
+**Released**: 2026.12.22
+
+**Manifests**: <https://github.com/plus3it/spel/blob/2026.12.1/manifests>
+
+**Summary**:
+
+*   Amazon Linux 2023.12.20261219
+*   Adds `aws_associate_public_ip_address` build variable; builds now let EC2 choose the AZ by default ([PR 852](https://github.com/plus3it/spel/pull/852))
+*   EL9: Increases /var partition to 3GB to address out of space issues ([PR 857](https://github.com/plus3it/spel/pull/857))
+*   "Extra" packages updated in this release:
+    - aws-cli/2.44.6
+    - ec2-hibinit-agent-1.0.13-0
+    - ec2-utils-2.3.0-1.el9.0.2
+
 ### [2026.11.1](https://github.com/plus3it/spel/releases/tag/2026.11.1)
 
 **Released**: 2026.11.17
